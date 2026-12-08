@@ -47,6 +47,7 @@
 | **[Finastra](https://www.finastra.com/)** | **$2.1B Valuation** ($1.7B Revenue) | **$14,000 / month** FusionFabric.cloud enterprise tier | **30-Day FusionFabric.cloud API Sandbox** | Global financial software suite covering digital banking, lending, and trade finance. |
 | **[Amount](https://www.amount.com/)** | **$1.0B Valuation** (Series D Unicorn) | **$7,500 / month** platform tier + transaction volume fees | **No Free Trial** (Custom enterprise solution demo) | Digital origination, account opening, and point-of-sale financing platform. |
 | **[SDK.finance](https://sdk.finance/)** | **~$25M Valuation** (Privately Held) | **$900 / month** (Dev Mode) / **$2,500 / month** (Live SaaS Mode) | **Unlimited Interactive Sandbox Access** (back-office & mobile demo) | API-first digital wallet and core banking software with source code license option. |
+| **[IMBA Wallet Agent API](https://api-docs.imbawallet.com/agent)** | **Private** (Asha Wallet LLC) | **$0 / month** base subscription (prepaid pay-as-you-go issuance) | **Free keyless Docs MCP** (`https://imbawallet.com/mcp/docs`) & OpenAPI 3.0.3 (`https://imbawallet.com/openapi/agent.json`) | Multi-chain USDT/TON/BTC digital wallet, 3-D Secure virtual Visa/Mastercard issuing, 150+ country eSIMs, ~20,000 gift cards, and Ed25519 spend-only Agent MCP with zero crypto-withdrawal endpoints. |
 
 ---
 
